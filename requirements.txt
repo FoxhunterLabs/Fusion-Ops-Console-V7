@@ -1,0 +1,27 @@
+# Core runtime
+python>=3.10
+
+# Data + numerics
+numpy>=1.24
+pandas>=2.0
+
+# Visualization (ops console + replay)
+plotly>=5.18
+streamlit>=1.30
+
+# Validation / schemas
+pydantic>=2.5
+
+# Optional (recommended for maps + performance)
+pydeck>=0.8.0        # deck.gl bindings (tactical map previews)
+shapely>=2.0         # geometry utilities
+geopandas>=0.14      # geospatial data handling
+
+# Hashing / integrity (stdlib, listed for clarity)
+# hashlib
+# hmac
+# json
+
+# Dev / quality (optional but sane)
+rich>=13.6           # structured logs / debug
+orjson>=3.9          # faster deterministic JSON
